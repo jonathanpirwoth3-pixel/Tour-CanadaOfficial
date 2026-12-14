@@ -5,100 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45155c02-7ec8-4e0a-a39a-89011f2623b4" name="Changes" comment="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
-      <change afterPath="$PROJECT_DIR$/Ontario/Accommodation.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Amusement.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Niagara/Accommodation/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Accommodation/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Amusement/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Attractions/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Region.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Toronto/Homepage/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/Waterloo/Accommodation/script.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/js/accommodation.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/js/amusement.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/js/attractions.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Ontario/js/region.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Homepage/Homepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/Homepage/Homepage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Layout/css.css" beforeDir="false" afterPath="$PROJECT_DIR$/Layout/css.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/Accomodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/Attractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/Durham.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Accommodation/Accomodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Accommodation/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Attractions/Attractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Homepage/Halton.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/OntarioHomepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/OntarioHomepage.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Accommodation/Accommodtaion.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Accommodation/script.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Attractions/Attractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Homepage/NigaraHomepage.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Homepage/script.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/Accommodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/Attractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/Accomodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/BishaHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/BishaHotel.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/ChelseaHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/ChelseaHotel.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/FairmountRoyalYork.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/FairmountRoyalYork.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/Fourseasons.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/Fourseasons.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/RitzCarltonToronto.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/RitzCarltonToronto.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/SheratonCentreTorontoHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/SheratonCentreTorontoHotel.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/StRegisToronto.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/StRegisToronto.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Amusment.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Canada'sWonderland .webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/Canada'sWonderland .webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/CasaLoma.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/CasaLoma.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/DistilleryDistrict.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/DistilleryDistrict.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Ripley'sAquarium.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/Ripley'sAquarium.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/RoyalOntarioMuseum.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/RoyalOntarioMuseum.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/TheRecRoom.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/TheRecRoom.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/TorontoIslands.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/TorontoIslands.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/WoodbineMall.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/WoodbineMall.webp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Attractions/Attractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Homepage/Toronto.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Homepage/Toronto.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Accomodation/Accomodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Accomodation/script.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Attractions/Attractions.html" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Attractions.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/Accommodation.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/HiltonHotel.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/MartriotMarkham.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/SheratonParkway.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/TorontoMarriottMarkham6.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRaloft.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRdelta.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRelement.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRresidenceinn.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/script.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/Amusement.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/Attrractions.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/York Region.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -277,7 +184,7 @@
       <workItem from="1797003826003" duration="4246000" />
       <workItem from="1797079177360" duration="2623000" />
       <workItem from="1797101050604" duration="4965000" />
-      <workItem from="1797265354078" duration="591000" />
+      <workItem from="1797265354078" duration="1571000" />
     </task>
     <task id="LOCAL-00001" summary="Today">
       <option name="closed" value="true" />
@@ -559,7 +466,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795045126964</updated>
     </task>
-    <option name="localTasksCounter" value="36" />
+    <task id="LOCAL-00036" summary="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1797267286221</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1797267286222</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
