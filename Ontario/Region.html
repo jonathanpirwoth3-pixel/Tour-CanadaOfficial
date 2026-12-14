@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Tour Ontario</title>
+    <link rel="stylesheet" href="../Layout/css.css">
+</head>
+<body style="background: linear-gradient(to right, red, blue, orange);">
+
+<main>
+    <div id="region-options"></div>
+</main>
+
+<script>
+    // 1. Grab the region from the URL (e.g. Region.html?region=DurhamRegion)
+    const params = new URLSearchParams(window.location.search);
+    window.CURRENT_REGION = params.get("region") || "DurhamRegion";
+    window.REGION_HOME_PATH = `${window.CURRENT_REGION}/Homepage`;
+
+    // 2. Update browser tab title (e.g. "Tour Durham Region")
+    const formattedName = window.CURRENT_REGION.replace(/([A-Z])/g, " $1").trim();
+    document.getElementById("page-title").textContent = `Tour ${formattedName}`;
+
+    // 3. Load that region's Homepage data (script.js), then load shared js/region.js
+    const dataScript = document.createElement("script");
+    dataScript.src = `${window.REGION_HOME_PATH}/script.js`;
+
+    dataScript.onload = function () {
+        const sharedScript = document.createElement("script");
+        sharedScript.src = "js/region.js";
+        document.body.appendChild(sharedScript);
+    };
+
+    document.body.appendChild(dataScript);
+</script>
+
+</body>
+</html>

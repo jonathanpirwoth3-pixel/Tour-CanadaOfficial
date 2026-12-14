@@ -2,7 +2,7 @@ const places = [
     {
         title: "Toronto",
         image: "Toronto.webp",
-        link: "../Toronto/Homepage/Toronto.html",
+        link: "../Region.html?region=Toronto",
         description: `
         Areas: Toronto, Scarborough, North York, Etobicoke, York, East York`,
         imageTitle: "Toronto City Skyline",
@@ -14,7 +14,7 @@ const places = [
     {
         title: "York Region",
         image: "YorkRegion.webp",
-        link: "../YorkRegion/Homepage/York Region.html",
+        link: "../Region.html?region=YorkRegion",
         description: `
            Markham, Vaughan, Richmond Hill, Newmarket, Aurora, Whitchurch-Stouffville, East Gwillimbury, Georgina, King
             `,
@@ -27,19 +27,18 @@ const places = [
     {
         title: "Durham Region",
         image: "CanadianAutomotiveMuseum.webp",
-        link: "../DurhamRegion/Homepage/Durham.html",
+        link: "../Region.html?region=DurhamRegion",
         description: `
         Pickering, Ajax, Whitby, Oshawa, Bowmanville, Courtice, Newcastle, Port Perry, Uxbridge, Beaverton, Cannington, Brooklin
         `,
         imageTitle: "Canadian Automotive Museum",
         imageAuthor: "Brandon",
         imageSource: "https://www.pexels.com/photo/vintage-cars-in-a-well-lighted-room-175568/",
-
     },
     {
         title: "Peel Region",
         image: "",
-        link: "../PeelRegion/Homepage/Peel.html",
+        link: "../Region.html?region=PeelRegion",
         description: `Mississauga: Port Credit, Streetville, Cooksville. 
         Brampton:Downtown Brampton, Heart Lake.
         Caledon: Bolton, Caledon East, Inglewood.`,
@@ -50,24 +49,30 @@ const places = [
     {
         title: "Nigara Falls",
         image: "",
-        link: "../Nigara/Homepage/NigaraHomepage.html",
-        description: `Mississauga: Port Credit, Streetville, Cooksville. 
-        Brampton:Downtown Brampton, Heart Lake.
-        Caledon: Bolton, Caledon East, Inglewood.`,
+        link: "../Region.html?region=Nigara",
+        description: `Niagara Falls, St. Catharines, Welland, Niagara-on-the-Lake, Fort Erie, Grimsby, Lincoln, Thorold.`,
         imageTitle: "",
         imageAuthor: "",
         imageSource: "",
     },
-    { title: "Halton Region",
+    {
+        title: "Halton Region",
         image: "",
-        link: "../Halton/Homepage/Halton.html",
-        description: `Mississauga: Port Credit, Streetville, Cooksville. 
-        Brampton:Downtown Brampton, Heart Lake.
-        Caledon: Bolton, Caledon East, Inglewood.`,
+        link: "../Region.html?region=Halton",
+        description: `Oakville, Burlington, Milton, Halton Hills.`,
         imageTitle: "",
         imageAuthor: "",
         imageSource: "",
     },
+    {
+        title: "Waterloo Region",
+        image: "waterloo.webp",
+        link: "../Region.html?region=Waterloo",
+        description: "Kitchener, Cambridge and Waterloo",
+        imageTitle: "",
+        imageAuthor: "",
+        imageSource: "",
+    }
 ];
 
 const container = document.getElementById("places");
@@ -78,7 +83,6 @@ places.forEach(place => {
 
             <a href="${place.link ?? "#"}">
                 <img src="${place.image}" alt="${place.title}" loading="lazy" decoding="async">
-                   
             </a>
 
             <div class="place-info">
@@ -116,26 +120,17 @@ places.forEach(place => {
         </div>
     `;
 });
+
 document.querySelectorAll("#places .place").forEach(card => {
-
-    // This is the destination link currently around the image
     const destinationLink = card.querySelector(":scope > a");
-
     if (!destinationLink) return;
 
     card.style.cursor = "pointer";
 
     card.addEventListener("click", function(event) {
-
-        // If they clicked the Wikimedia/image-credit link,
-        // let that link work normally
         if (event.target.closest(".image-credit a")) {
             return;
         }
-
-        // Otherwise clicking anywhere on the card
-        // goes to the destination page
         window.location.href = destinationLink.href;
     });
-
 });

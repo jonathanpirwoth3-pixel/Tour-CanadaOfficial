@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Ontario Amusement</title>
+    <link rel="stylesheet" href="../Layout/css.css">
+</head>
+<body style="background: linear-gradient(to right, darkred, darkblue);">
+<header>
+    <h1 id="page-heading">Amusement</h1>
+</header>
+<form class="hotel-search-container" id="hotelSearchForm">
+    <input
+            type="search"
+            id="hotel-search"
+            placeholder="Search fun places to spend time..."
+    >
+    <button type="submit">Search</button>
+</form>
+<main>
+    <div id="amusement-container"></div>
+</main>
+
+<script>
+    // 1. Read the region from the URL (e.g. Amusement.html?region=Toronto)
+    const params = new URLSearchParams(window.location.search);
+    const region = params.get("region") || "DurhamRegion";
+
+    // Handle Toronto's folder spelling if it's still "Amusment"
+    const categoryFolder = (region === "Toronto") ? "Amusement" : "Amusement";
+    window.REGION_PATH = `${region}/${categoryFolder}`;
+
+    // 2. Automatically update the tab title and main heading
+    const formattedName = region.replace(/([A-Z])/g, " $1").trim();
+    document.getElementById("page-title").textContent = `${formattedName} Amusement`;
+    document.getElementById("page-heading").textContent = `${formattedName} Amusement`;
+
+    // 3. Load that region's amusement database (script.js), then load shared js/amusement.js
+    const dataScript = document.createElement("script");
+    dataScript.src = `${window.REGION_PATH}/script.js`;
+
+    dataScript.onload = function () {
+        const sharedScript = document.createElement("script");
+        sharedScript.src = "js/amusement.js";
+        document.body.appendChild(sharedScript);
+    };
+
+    dataScript.onerror = function () {
+        document.getElementById("amusement-container").innerHTML =
+            `<p style="color: white; text-align: center;">Could not load amusement places for ${formattedName}.</p>`;
+    };
+
+    document.body.appendChild(dataScript);
+</script>
+</body>
+</html>

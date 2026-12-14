@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title id="page-title">Ontario Accommodation</title>
+    <!-- Updated path: only 1 folder up to Tour-Canada Official/Layout/css.css -->
+    <link rel="stylesheet" href="../Layout/css.css">
+</head>
+<body style="background: linear-gradient(to right, darkred, gold)";>
+
+<form class="hotel-search-container" id="hotelSearchForm">
+    <input
+            type="search"
+            id="hotel-search"
+            placeholder="Search hotels or city..."
+    >
+    <button type="submit">Search</button>
+</form>
+
+<div id="hotel-container"></div>
+
+<script>
+    // 1. Read the region from the URL (e.g. Accommodation.html?region=DurhamRegion)
+    const params = new URLSearchParams(window.location.search);
+    const region = params.get("region") || "DurhamRegion";
+
+    // Handle Toronto's folder spelling if you haven't renamed it yet
+    const categoryFolder = (region === "Toronto") ? "Accommodation" : "Accommodation";
+    window.REGION_PATH = `${region}/${categoryFolder}`;
+
+    // 2. Automatically update the browser tab title (e.g., "DurhamRegion Accommodation")
+    const formattedName = region.replace(/([A-Z])/g, " $1").trim();
+    document.getElementById("page-title").textContent = `${formattedName} Accommodation`;
+
+    // 3. Load that region's hotel database (script.js), then load shared js/accommodation.js
+    const dataScript = document.createElement("script");
+    dataScript.src = `${window.REGION_PATH}/script.js`;
+
+    dataScript.onload = function () {
+        const sharedScript = document.createElement("script");
+        sharedScript.src = "js/accommodation.js";
+        document.body.appendChild(sharedScript);
+    };
+
+    dataScript.onerror = function () {
+        document.getElementById("hotel-container").innerHTML =
+            `<p style="color: white; text-align: center;">Could not load hotels for ${formattedName}.</p>`;
+    };
+
+    document.body.appendChild(dataScript);
+</script>
+
+</body>
+</html>

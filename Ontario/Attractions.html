@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Ontario Attractions</title>
+    <link rel="stylesheet" href="../Layout/css.css">
+</head>
+<body style="background: linear-gradient(to right, orange, darkblue, black);">
+<section class="attractions-section">
+
+    <form class="hotel-search-container" id="hotelSearchForm">
+        <input
+                type="search"
+                id="hotel-search"
+                placeholder="Search attractions..."
+        >
+        <button type="submit">Search</button>
+    </form>
+
+    <div id="attractions-container">
+        <!-- JavaScript will automatically add attraction cards here -->
+    </div>
+
+</section>
+
+<script>
+    // 1. Read the region from the URL (e.g. Attractions.html?region=DurhamRegion)
+    const params = new URLSearchParams(window.location.search);
+    const region = params.get("region") || "DurhamRegion";
+    window.REGION_PATH = `${region}/Attractions`;
+
+    // 2. Automatically update the browser tab title
+    const formattedName = region.replace(/([A-Z])/g, " $1").trim();
+    document.getElementById("page-title").textContent = `${formattedName} Attractions`;
+
+    // 3. Load that region's attractions database (script.js), then load shared js/attractions.js
+    const dataScript = document.createElement("script");
+    dataScript.src = `${window.REGION_PATH}/script.js`;
+
+    dataScript.onload = function () {
+        const sharedScript = document.createElement("script");
+        sharedScript.src = "js/attractions.js";
+        document.body.appendChild(sharedScript);
+    };
+
+    dataScript.onerror = function () {
+        document.getElementById("attractions-container").innerHTML =
+            `<p style="color: white; text-align: center;">Could not load attractions for ${formattedName}.</p>`;
+    };
+
+    document.body.appendChild(dataScript);
+</script>
+
+</body>
+</html>

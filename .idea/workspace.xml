@@ -4,7 +4,102 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="45155c02-7ec8-4e0a-a39a-89011f2623b4" name="Changes" comment="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml" />
+    <list default="true" id="45155c02-7ec8-4e0a-a39a-89011f2623b4" name="Changes" comment="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <change afterPath="$PROJECT_DIR$/Ontario/Accommodation.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Amusement.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Niagara/Accommodation/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Accommodation/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Amusement/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Ottawa/Attractions/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Region.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Toronto/Homepage/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Waterloo/Accommodation/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/js/accommodation.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/js/amusement.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/js/attractions.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/js/region.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Homepage/Homepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/Homepage/Homepage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Layout/css.css" beforeDir="false" afterPath="$PROJECT_DIR$/Layout/css.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/Accomodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Accommodation/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/Attractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/Durham.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/DurhamRegion/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Accommodation/Accomodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Accommodation/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Attractions/Attractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Homepage/Halton.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Halton/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Halton/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/OntarioHomepage.html" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/OntarioHomepage.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Accommodation/Accommodtaion.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Accommodation/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Attractions/Attractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Homepage/NigaraHomepage.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Nigara/Homepage/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/Accommodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Accommodation/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/Attractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/PeelRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/PeelRegion/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/Accomodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/BishaHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/BishaHotel.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/ChelseaHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/ChelseaHotel.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/FairmountRoyalYork.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/FairmountRoyalYork.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/Fourseasons.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/Fourseasons.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/RitzCarltonToronto.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/RitzCarltonToronto.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/SheratonCentreTorontoHotel.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/SheratonCentreTorontoHotel.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/StRegisToronto.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/StRegisToronto.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Accomodation/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Accommodation/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Amusment.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Canada'sWonderland .webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/Canada'sWonderland .webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/CasaLoma.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/CasaLoma.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/DistilleryDistrict.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/DistilleryDistrict.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/Ripley'sAquarium.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/Ripley'sAquarium.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/RoyalOntarioMuseum.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/RoyalOntarioMuseum.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/TheRecRoom.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/TheRecRoom.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/TorontoIslands.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/TorontoIslands.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/WoodbineMall.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/WoodbineMall.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Amusment/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Attractions/Attractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Toronto/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Homepage/Toronto.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Toronto/Homepage/Toronto.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Niagara/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Accomodation/Accomodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Accomodation/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Waterloo/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Waterloo/Attractions/Attractions.html" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Attractions.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/Accommodation.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/HiltonHotel.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/MartriotMarkham.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/SheratonParkway.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/TorontoMarriottMarkham6.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRaloft.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRdelta.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRelement.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/YRresidenceinn.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Accomodation/script.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/Amusement.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Amusement/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/Attrractions.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Attractions/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/York Region.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/YorkRegion/Homepage/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -43,23 +138,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0006233654545948" />
-      <entry key="S2" value="1.211625118093488" />
-      <entry key="S5" value="2.0226182057140214" />
-      <entry key="S10" value="3.4492021355607787" />
-      <entry key="S30" value="6.852047704861949" />
-      <entry key="S60" value="8.590166351884154" />
-      <entry key="M2" value="9.695769236319606" />
-      <entry key="M5" value="10.452173357819904" />
-      <entry key="M10" value="10.721523809251519" />
-      <entry key="M15" value="10.81345914832751" />
-      <entry key="M30" value="10.98442587647667" />
-      <entry key="H1" value="14.168050549531078" />
-      <entry key="H2" value="45.03396486995985" />
-      <entry key="H4" value="168.7638195386488" />
-      <entry key="D1" value="764.3352911375498" />
-      <entry key="W1" value="1022.3667277282062" />
+      <entry key="MS100" value="1.0059207678379312" />
+      <entry key="MS500" value="1.3584888120039569" />
+      <entry key="S2" value="1.7737824967713518" />
+      <entry key="S5" value="1.9025082998357574" />
+      <entry key="S10" value="1.9529214896218452" />
+      <entry key="S30" value="2.279723913180175" />
+      <entry key="S60" value="3.3441235212758205" />
+      <entry key="M2" value="5.209791959420576" />
+      <entry key="M5" value="8.240751260405748" />
+      <entry key="M10" value="10.913697728846254" />
+      <entry key="M15" value="12.647126184598784" />
+      <entry key="M30" value="15.612963034222336" />
+      <entry key="H1" value="19.845614502033367" />
+      <entry key="H2" value="34.99672253933991" />
+      <entry key="H4" value="95.7208125874773" />
+      <entry key="D1" value="721.9341175434301" />
+      <entry key="W1" value="1147.7347221134887" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -67,37 +162,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="3.3119455807178305E-185" />
-      <entry key="S60" value="8.108625059081279E-93" />
-      <entry key="M2" value="1.2722827468894644E-46" />
-      <entry key="M5" value="6.642844636323083E-19" />
-      <entry key="M10" value="1.152592562334194E-9" />
-      <entry key="M15" value="1.3850228347463242E-6" />
-      <entry key="M30" value="0.00166447442899042" />
-      <entry key="H1" value="0.05889607365629255" />
-      <entry key="H2" value="0.47081494548652986" />
-      <entry key="H4" value="2.3057026436705166" />
-      <entry key="D1" value="13.530719396227656" />
-      <entry key="W1" value="18.90319411876215" />
+      <entry key="S30" value="4.804185461679962E-167" />
+      <entry key="S60" value="6.9312231688786E-84" />
+      <entry key="M2" value="2.6327216276846683E-42" />
+      <entry key="M5" value="2.3343285218292318E-17" />
+      <entry key="M10" value="4.8314889235402705E-9" />
+      <entry key="M15" value="2.8579458254947882E-6" />
+      <entry key="M30" value="0.0016905494134206625" />
+      <entry key="H1" value="0.04120041848662628" />
+      <entry key="H2" value="0.22056985856494815" />
+      <entry key="H4" value="0.8986018448302683" />
+      <entry key="D1" value="11.174175598023668" />
+      <entry key="W1" value="19.16148319036542" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4251764685953044E-16" />
-      <entry key="MS500" value="0.001173716919537931" />
-      <entry key="S2" value="0.3598894048202137" />
-      <entry key="S5" value="1.4760482109134678" />
-      <entry key="S10" value="3.1042007025414304" />
-      <entry key="S30" value="6.701055105242592" />
-      <entry key="S60" value="8.506533645643026" />
-      <entry key="M2" value="9.651425302079396" />
-      <entry key="M5" value="10.433750848602951" />
-      <entry key="M10" value="10.712191120246398" />
-      <entry key="M15" value="10.807210992179133" />
-      <entry key="M30" value="10.982900112825597" />
-      <entry key="H1" value="14.22458121222649" />
-      <entry key="H2" value="45.500915485153264" />
-      <entry key="H4" value="171.06293666828242" />
-      <entry key="D1" value="777.8612112162932" />
-      <entry key="W1" value="1041.2690038212563" />
+      <entry key="MS100" value="0.009800035398232166" />
+      <entry key="MS500" value="0.6879087999374918" />
+      <entry key="S2" value="1.5313781718695496" />
+      <entry key="S5" value="1.7974092099108778" />
+      <entry key="S10" value="1.8988817865539525" />
+      <entry key="S30" value="2.2550853414880785" />
+      <entry key="S60" value="3.3151390772347136" />
+      <entry key="M2" value="5.179579410939266" />
+      <entry key="M5" value="8.219893211166072" />
+      <entry key="M10" value="10.900675251394176" />
+      <entry key="M15" value="12.637621142221574" />
+      <entry key="M30" value="15.609212065102222" />
+      <entry key="H1" value="19.882281568769432" />
+      <entry key="H2" value="35.21105365474769" />
+      <entry key="H4" value="96.61177388263471" />
+      <entry key="D1" value="733.1024779013354" />
+      <entry key="W1" value="1166.894970328827" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -133,7 +228,8 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -155,7 +251,6 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
       </set>
     </attachedChunks>
   </component>
@@ -166,6 +261,23 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1786368003370</updated>
+      <workItem from="1795463861882" duration="3656000" />
+      <workItem from="1795559838099" duration="35000" />
+      <workItem from="1795621486499" duration="243000" />
+      <workItem from="1795647939518" duration="2181000" />
+      <workItem from="1795691294139" duration="38000" />
+      <workItem from="1795886373234" duration="1239000" />
+      <workItem from="1795960474128" duration="3942000" />
+      <workItem from="1796038652627" duration="1138000" />
+      <workItem from="1796745671381" duration="6051000" />
+      <workItem from="1796844649087" duration="2856000" />
+      <workItem from="1796931430109" duration="2419000" />
+      <workItem from="1796945817391" duration="1354000" />
+      <workItem from="1797003227152" duration="304000" />
+      <workItem from="1797003826003" duration="4246000" />
+      <workItem from="1797079177360" duration="2623000" />
+      <workItem from="1797101050604" duration="4965000" />
+      <workItem from="1797265354078" duration="591000" />
     </task>
     <task id="LOCAL-00001" summary="Today">
       <option name="closed" value="true" />
@@ -439,7 +551,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795045047288</updated>
     </task>
-    <option name="localTasksCounter" value="35" />
+    <task id="LOCAL-00035" summary="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1795045126964</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1795045126964</updated>
+    </task>
+    <option name="localTasksCounter" value="36" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
