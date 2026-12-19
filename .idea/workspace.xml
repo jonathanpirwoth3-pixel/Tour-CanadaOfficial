@@ -5,7 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="45155c02-7ec8-4e0a-a39a-89011f2623b4" name="Changes" comment="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/FrontenacCounty.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/Muskoka.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/Niagara.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/Ottawa.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/PeelRegion.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/PrinceEdwardCounty.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/SimcoeCounty.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ontario/Homepage/WaterlooRegion.webp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Layout/css.css" beforeDir="false" afterPath="$PROJECT_DIR$/Layout/css.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/Toronto.webp" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/Toronto.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Ontario/Homepage/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Ontario/Homepage/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,23 +56,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0059207678379312" />
-      <entry key="MS500" value="1.3584888120039569" />
-      <entry key="S2" value="1.7737824967713518" />
-      <entry key="S5" value="1.9025082998357574" />
-      <entry key="S10" value="1.9529214896218452" />
-      <entry key="S30" value="2.279723913180175" />
-      <entry key="S60" value="3.3441235212758205" />
-      <entry key="M2" value="5.209791959420576" />
-      <entry key="M5" value="8.240751260405748" />
-      <entry key="M10" value="10.913697728846254" />
-      <entry key="M15" value="12.647126184598784" />
-      <entry key="M30" value="15.612963034222336" />
-      <entry key="H1" value="19.845614502033367" />
-      <entry key="H2" value="34.99672253933991" />
-      <entry key="H4" value="95.7208125874773" />
-      <entry key="D1" value="721.9341175434301" />
-      <entry key="W1" value="1147.7347221134887" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000266" />
+      <entry key="S10" value="1.000000361276675" />
+      <entry key="S30" value="1.0383331377869724" />
+      <entry key="S60" value="1.8929124640596808" />
+      <entry key="M2" value="5.739462381065644" />
+      <entry key="M5" value="15.078050903261973" />
+      <entry key="M10" value="22.455696817191473" />
+      <entry key="M15" value="26.33812513322973" />
+      <entry key="M30" value="31.953925895711347" />
+      <entry key="H1" value="37.72357864402489" />
+      <entry key="H2" value="53.48281797636459" />
+      <entry key="H4" value="114.07447802260651" />
+      <entry key="D1" value="740.1294420031153" />
+      <entry key="W1" value="1167.3279993863557" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,37 +80,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="4.804185461679962E-167" />
-      <entry key="S60" value="6.9312231688786E-84" />
-      <entry key="M2" value="2.6327216276846683E-42" />
-      <entry key="M5" value="2.3343285218292318E-17" />
-      <entry key="M10" value="4.8314889235402705E-9" />
-      <entry key="M15" value="2.8579458254947882E-6" />
-      <entry key="M30" value="0.0016905494134206625" />
-      <entry key="H1" value="0.04120041848662628" />
-      <entry key="H2" value="0.22056985856494815" />
-      <entry key="H4" value="0.8986018448302683" />
-      <entry key="D1" value="11.174175598023668" />
-      <entry key="W1" value="19.16148319036542" />
+      <entry key="S30" value="4.213861209885039E-170" />
+      <entry key="S60" value="2.0527691565017796E-85" />
+      <entry key="M2" value="4.530749558849818E-43" />
+      <entry key="M5" value="1.1546969607876814E-17" />
+      <entry key="M10" value="3.3980832255665543E-9" />
+      <entry key="M15" value="2.2602475521731777E-6" />
+      <entry key="M30" value="0.0015034149933230746" />
+      <entry key="H1" value="0.03885323019552213" />
+      <entry key="H2" value="0.21419479672726072" />
+      <entry key="H4" value="0.885520626765324" />
+      <entry key="D1" value="11.14689870306992" />
+      <entry key="W1" value="19.154794126882543" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.009800035398232166" />
-      <entry key="MS500" value="0.6879087999374918" />
-      <entry key="S2" value="1.5313781718695496" />
-      <entry key="S5" value="1.7974092099108778" />
-      <entry key="S10" value="1.8988817865539525" />
-      <entry key="S30" value="2.2550853414880785" />
-      <entry key="S60" value="3.3151390772347136" />
-      <entry key="M2" value="5.179579410939266" />
-      <entry key="M5" value="8.219893211166072" />
-      <entry key="M10" value="10.900675251394176" />
-      <entry key="M15" value="12.637621142221574" />
-      <entry key="M30" value="15.609212065102222" />
-      <entry key="H1" value="19.882281568769432" />
-      <entry key="H2" value="35.21105365474769" />
-      <entry key="H4" value="96.61177388263471" />
-      <entry key="D1" value="733.1024779013354" />
-      <entry key="W1" value="1166.894970328827" />
+      <entry key="MS100" value="0.8585654364377537" />
+      <entry key="MS500" value="0.9699619103417348" />
+      <entry key="S2" value="0.9924043746858185" />
+      <entry key="S5" value="0.996954798466277" />
+      <entry key="S10" value="0.9984765882869845" />
+      <entry key="S30" value="1.0372760818049787" />
+      <entry key="S60" value="1.8854992621344921" />
+      <entry key="M2" value="5.718280727854859" />
+      <entry key="M5" value="15.050824579609127" />
+      <entry key="M10" value="22.434822084078938" />
+      <entry key="M15" value="26.32189850141091" />
+      <entry key="M30" value="31.945733809205777" />
+      <entry key="H1" value="37.75559250474485" />
+      <entry key="H2" value="53.68963674753441" />
+      <entry key="H4" value="114.9518014774039" />
+      <entry key="D1" value="751.2704270807569" />
+      <entry key="W1" value="1186.4815428549944" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -128,7 +139,7 @@
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/jonathan komoli/OneDrive/Desktop/Tour-Canada/Tour-Canada Official/Homepage&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jonathan komoli/OneDrive/Desktop/Tour-Canada/Tour-Canada Official/Ontario/Homepage&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -141,11 +152,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\Homepage" />
       <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Homepage" />
       <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\DurhamRegion\Accommodation" />
       <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\PeelRegion\Homepage" />
       <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\PeelRegion\Accommodation" />
-      <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\DurhamRegion\Attractions" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\jonathan komoli\OneDrive\Desktop\Tour-Canada\Tour-Canada Official\Ontario\DurhamRegion\Attractions" />
@@ -184,7 +195,14 @@
       <workItem from="1797003826003" duration="4246000" />
       <workItem from="1797079177360" duration="2623000" />
       <workItem from="1797101050604" duration="4965000" />
-      <workItem from="1797265354078" duration="1571000" />
+      <workItem from="1797265354078" duration="3055000" />
+      <workItem from="1797371970057" duration="2884000" />
+      <workItem from="1797449985106" duration="597000" />
+      <workItem from="1797451037826" duration="2044000" />
+      <workItem from="1797609468498" duration="4486000" />
+      <workItem from="1797631125895" duration="1183000" />
+      <workItem from="1797689871922" duration="2287000" />
+      <workItem from="1797693416774" duration="1637000" />
     </task>
     <task id="LOCAL-00001" summary="Today">
       <option name="closed" value="true" />
@@ -474,7 +492,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797267286222</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="Merge remote-tracking branch 'origin/master'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1797267753859</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1797267753859</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

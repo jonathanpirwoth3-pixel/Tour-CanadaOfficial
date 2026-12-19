@@ -1335,5 +1335,21 @@ body:has(#toronto-options) {
     padding-bottom: 8px;
     border-bottom: 2px solid rgba(255, 255, 255, 0.3);
 }
+/* Title inside the green box */
+.place-info h2 {
+    font-size: 1.35rem; /* ~21px */
+}
+
+/* "Areas:" text inside the green box */
+.place-info p {
+    font-size: 0.9rem; /* ~14.5px */
+}
+
+/* Description, Amusements, and Attractions inside the white box */
+.image-credit p {
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
 
 
